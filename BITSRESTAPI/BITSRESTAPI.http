@@ -1,0 +1,6 @@
+@BITSRESTAPI_HostAddress = http://localhost:5151
+
+GET {{BITSRESTAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
